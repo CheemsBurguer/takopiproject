@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.pougang.takopi"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.pougang.takopi"
